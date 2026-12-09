@@ -1,0 +1,8 @@
+train: C:/Users/HOME LAB/Desktop/Brandon/train
+
+val: C:/Users/HOME LAB/Desktop/Brandon/val
+
+
+nc: 15 
+
+names: ['Person', 'Chair', 'Trolley', 'Column', 'Stool', 'Protruding Book', 'Near Path Entry', 'Garbage Bin', 'Study Area', 'Bag', 'Near Path Exit', 'Far Path Entry', 'Far Path Exit', 'Path Entry Narrow Angled', 'Device Charging Area'] 
