@@ -1,8 +1,22 @@
-train: C:/Users/HOME LAB/Desktop/Brandon/train
+# Dataset config for the library obstacle detector.
+# Edit train/val to point at your local copy (paths relative to where you run `yolo`).
+train: ./dataset/train
+val: ./dataset/val
 
-val: C:/Users/HOME LAB/Desktop/Brandon/val
-
-
-nc: 15 
-
-names: ['Person', 'Chair', 'Trolley', 'Column', 'Stool', 'Protruding Book', 'Near Path Entry', 'Garbage Bin', 'Study Area', 'Bag', 'Near Path Exit', 'Far Path Entry', 'Far Path Exit', 'Path Entry Narrow Angled', 'Device Charging Area'] 
+nc: 15
+names:
+  0: Person
+  1: Chair
+  2: Trolley
+  3: Column
+  4: Stool
+  5: Protruding Book
+  6: Near Path Entry
+  7: Garbage Bin
+  8: Study Area
+  9: Bag
+  10: Near Path Exit
+  11: Far Path Entry
+  12: Far Path Exit
+  13: Path Entry Narrow Angled
+  14: Device Charging Area
