@@ -21,7 +21,7 @@ The weights are hosted on Kaggle together with the raw images and YOLO annotatio
 **[YOLOv8 Obstacle Avoidance in a Library Environment (Kaggle)](https://www.kaggle.com/datasets/brandonchoo/yolov8-obstacle-avoidance-in-a-library-environment)**
 
 1. Download the dataset from the link above (a free Kaggle account is required).
-2. Find `best.pt` in the download. **TODO: note its path inside the Kaggle dataset.**
+2. Find `best.pt` in the download (train17/train17/weights/best.pt)
 3. Copy it into this folder, so the path is `models/best.pt`.
 
 Command-line alternative, using the [Kaggle API](https://www.kaggle.com/docs/api) (needs an API token set up):
